@@ -1,6 +1,6 @@
 # /loq/loc_data
 
-Provides Snapchat™ with your current location displaying Geofilters / Weather info.
+Provides Snapchat™ with your current location for displaying Geofilters / Weather info.
 
 ## Request
 
